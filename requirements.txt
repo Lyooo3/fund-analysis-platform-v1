@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+pandas
+openpyxl
+alembic
+python-multipart
+pydantic-settings
+langchain
+langchain-community
+openai
